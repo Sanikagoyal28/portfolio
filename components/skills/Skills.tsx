@@ -15,7 +15,6 @@ export default function Skills() {
         {skills.map((category, i) => (
           <Reveal key={category.title} className="skill-card" delay={staggerDelay(i)}>
             <div className="skill-head">
-              <span className="skill-ico">{category.icon}</span>
               <h3>{category.title}</h3>
             </div>
             <TagList tags={category.tags} />

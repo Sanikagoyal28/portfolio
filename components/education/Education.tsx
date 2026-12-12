@@ -13,7 +13,6 @@ export default function Education() {
             className="edu-card"
             delay={i === 0 ? undefined : 1}
           >
-            <span className="edu-ico">{item.icon}</span>
             <div className="edu-main">
               <div className="edu-top">
                 <div className="edu-degree">{item.degree}</div>

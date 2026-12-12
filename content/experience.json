@@ -1,44 +1,63 @@
 {
   "items": [
     {
-      "role": "Software Engineer (Frontend)",
-      "company": "Eka.care",
-      "period": "Dec 2024 — Present",
+      "role": "Software Engineer",
+      "company": "Eka Care",
+      "period": "Jun 2025 — Present",
       "paragraphs": [
         [
-          { "text": "Lead frontend engineer on " },
-          { "text": "EkaScribe", "emphasis": true },
-          { "text": ", an AI scribe that converts live consultations into structured prescriptions. The product spans a web app, a Windows/macOS desktop app, and a Chrome extension " },
-          { "text": "(5k+ installs)", "highlight": true },
-          { "text": " — together serving " },
-          { "text": "10k+ doctors", "highlight": true },
-          { "text": " across " },
-          { "text": "1M+ sessions", "highlight": true },
-          { "text": "." }
+          { "text": "Building and maintaining the product's main " },
+          { "text": "web app", "emphasis": true },
+          { "text": " in React, Next.js and TypeScript: live recording screens, results that stream in through the " },
+          { "text": "AG-UI protocol", "emphasis": true },
+          { "text": " as they are generated, and a rich-text editor for reviewing and editing documents." }
         ],
         [
-          { "text": "Architected the open-source " },
-          { "text": "Eka JS SDK", "emphasis": true },
-          { "text": " that powers EkaScribe, now adopted by the " },
-          { "text": "National Informatics Centre (NIC)", "emphasis": true },
-          { "text": ", CDAC, and other healthtech companies. Designed the " },
-          { "text": "Med Scribe Alliance SDK", "emphasis": true },
-          { "text": ", an open Scribe-EMR protocol that emits FHIR-standard output so any scribe engine can integrate with any EMR." }
+          { "text": "Developing an " },
+          { "text": "in-app AI assistant", "emphasis": true },
+          { "text": " that can read and edit a user's documents, run slash commands, and pull in data from other tools through " },
+          { "text": "MCP", "emphasis": true },
+          { "text": " connectors. Replies stream into the UI over SSE as they are generated." }
+        ],
+        [
+          { "text": "Architected an " },
+          { "text": "open-source JavaScript SDK", "emphasis": true },
+          { "text": " that lets other companies and government bodies add our recording and transcription flow to their own apps. Also designed an " },
+          { "text": "open protocol SDK", "emphasis": true },
+          { "text": " so any transcription engine can plug into any record system through one standard data format." }
         ],
         [
           { "text": "Engineered the " },
           { "text": "audio pipeline", "emphasis": true },
-          { "text": " behind the scribe — voice-activity detection for clean speech capture and off-main-thread chunked uploads through a " },
+          { "text": ": voice-activity detection so only real speech is captured, and chunked uploads that run in a " },
           { "text": "shared worker", "emphasis": true },
-          { "text": " — keeping recording smooth and lag-free even across long consultations." }
+          { "text": " off the main thread, keeping recording smooth even through hour-long sessions." }
         ],
         [
-          { "text": "Currently building " },
-          { "text": "AG-UI", "emphasis": true },
-          { "text": ", a dynamic rendering layer that turns streamed AI-agent events into live, editable prescription interfaces, with a Tiptap-based template editor for doctors." }
+          { "text": "Also contributing to the " },
+          { "text": "Electron desktop app", "emphasis": true },
+          { "text": ", where I'm adding offline support: work is saved locally in SQLite and synced in the background once the user is back online." }
         ]
       ],
-      "tags": ["React", "Next.js", "TypeScript", "Electron", "Chrome Extension", "Web Audio", "SSE", "SDK", "Tiptap"]
+      "tags": ["React", "Next.js", "TypeScript", "Electron", "SQLite", "MCP", "SSE", "Web Audio", "Web Workers", "SDK"]
+    },
+    {
+      "role": "Software Engineer (Intern)",
+      "company": "Eka Care",
+      "period": "Dec 2024 — May 2025",
+      "paragraphs": [
+        [
+          { "text": "Built the product's " },
+          { "text": "Chrome extension", "emphasis": true },
+          { "text": ", and made it easy for external record systems to integrate with it directly: they open the extension from inside their own app through simple window events, so users never have to leave the tool they already work in." }
+        ],
+        [
+          { "text": "Used " },
+          { "text": "agentic AI loops", "emphasis": true },
+          { "text": " to integrate with external record systems without any work from their side: the agent learns a system's structure once, saves its schema, and fills data into it in a single click." }
+        ]
+      ],
+      "tags": ["React", "TypeScript", "Chrome Extension", "AI Agents"]
     },
     {
       "role": "Frontend Developer (Intern)",

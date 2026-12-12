@@ -2,7 +2,7 @@ import Reveal from "@/components/common/Reveal";
 import RichText from "@/components/common/RichText";
 import SocialIcon from "@/components/common/SocialIcon";
 import { profile } from "@/data/content";
-import CodeCard from "./CodeCard";
+import NowCard from "./NowCard";
 import TypewriterRole from "./TypewriterRole";
 
 export default function Hero() {
@@ -61,13 +61,7 @@ export default function Hero() {
         </div>
 
         <Reveal className="hero-visual" delay={3}>
-          {profile.floatChips[0] && (
-            <span className="float-chip chip-1">{profile.floatChips[0]}</span>
-          )}
-          <CodeCard card={profile.codeCard} />
-          {profile.floatChips[1] && (
-            <span className="float-chip chip-2">{profile.floatChips[1]}</span>
-          )}
+          <NowCard card={profile.now} />
         </Reveal>
       </div>
     </header>

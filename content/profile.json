@@ -1,87 +1,34 @@
 {
   "firstName": "Sanika",
   "lastName": "Goyal",
-  "status": "Frontend Engineer · Bangalore, India",
-  "roles": [
-    "Frontend Engineer",
-    "Building AI-native interfaces",
-    "React · TypeScript · Next.js",
-    "Real-time & streaming UIs"
-  ],
+  "status": "Software Engineer · Bangalore, India",
+  "roles": ["Software Engineer", "React · TypeScript · Electron", "LLM tool calling & MCP", "Real-time & streaming UIs"],
   "heroSub": [
-    { "text": "I craft " },
-    { "text": "fast, polished web experiences", "emphasis": true },
-    { "text": " — from real-time apps to AI-native interfaces. I love turning complex problems into software that feels simple, alive, and a joy to use." }
+    { "text": "I'm a software engineer at " },
+    { "text": "Eka Care", "emphasis": true },
+    { "text": ". I work on web and desktop apps, and on features that use LLMs through tool calling and MCP." }
   ],
   "resumeUrl": "https://drive.google.com/file/d/119CHQuORdpBhnw1hqTnt8DlEVIh6lm7O/view?usp=sharing",
   "socials": [
     { "label": "GitHub", "href": "https://github.com/Sanikagoyal28", "icon": "github" },
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sanika-goyal-092002252/", "icon": "linkedin" },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/sanika-goyal-092002252/",
+      "icon": "linkedin"
+    },
     { "label": "LeetCode", "href": "https://leetcode.com/Sanika_goyal/", "icon": "leetcode" },
     { "label": "Email", "href": "mailto:sanikagoyal9@gmail.com", "icon": "email" }
   ],
-  "codeCard": {
-    "filename": "sanika.ts",
-    "tokens": [
-      { "text": "const", "type": "tk" },
-      { "text": " " },
-      { "text": "sanika", "type": "tv" },
-      { "text": " " },
-      { "text": "=", "type": "tu" },
-      { "text": " " },
-      { "text": "{", "type": "tu" },
-      { "text": "\n  " },
-      { "text": "role", "type": "tp" },
-      { "text": ":", "type": "tu" },
-      { "text": " " },
-      { "text": "\"Frontend Engineer\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": "\n  " },
-      { "text": "at", "type": "tp" },
-      { "text": ":", "type": "tu" },
-      { "text": " " },
-      { "text": "\"Eka.care\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": "\n  " },
-      { "text": "building", "type": "tp" },
-      { "text": ":", "type": "tu" },
-      { "text": " " },
-      { "text": "[", "type": "tu" },
-      { "text": "\"AI Scribe\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": " " },
-      { "text": "\"SDKs\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": " " },
-      { "text": "\"AG-UI\"", "type": "ts" },
-      { "text": "],", "type": "tu" },
-      { "text": "\n  " },
-      { "text": "stack", "type": "tp" },
-      { "text": ":", "type": "tu" },
-      { "text": " " },
-      { "text": "[", "type": "tu" },
-      { "text": "\"React\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": " " },
-      { "text": "\"TypeScript\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": " " },
-      { "text": "\"Electron\"", "type": "ts" },
-      { "text": "],", "type": "tu" },
-      { "text": "\n  " },
-      { "text": "focus", "type": "tp" },
-      { "text": ":", "type": "tu" },
-      { "text": " " },
-      { "text": "\"AI-native interfaces\"", "type": "ts" },
-      { "text": ",", "type": "tu" },
-      { "text": "\n  " },
-      { "text": "openTo", "type": "tp" },
-      { "text": ":", "type": "tu" },
-      { "text": " " },
-      { "text": "\"exciting opportunities ✨\"", "type": "ts" },
-      { "text": "\n" },
-      { "text": "};", "type": "tu" }
+  "now": {
+    "title": "Now",
+    "items": [
+      { "label": "Role", "value": "Software Engineer at Eka Care" },
+      {
+        "label": "Working on",
+        "value": "Web frontend, and in-app AI assistants that use tools through MCP"
+      },
+      { "label": "Stack", "value": "React, TypeScript, Next.js, Electron" },
+      { "label": "Based in", "value": "Bangalore, India" }
     ]
-  },
-  "floatChips": ["⚛️ React + TypeScript", "🎙️ Building AI Scribe"]
+  }
 }

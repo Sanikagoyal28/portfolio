@@ -1,36 +1,20 @@
 {
   "categories": [
     {
-      "icon": "⌨️",
       "title": "Languages",
       "tags": ["TypeScript", "JavaScript", "C++", "C", "HTML", "CSS"]
     },
     {
-      "icon": "⚛️",
-      "title": "Frameworks & Technologies",
-      "tags": [
-        "React.js",
-        "Next.js",
-        "Electron",
-        "React Native",
-        "Redux / Toolkit",
-        "Node.js",
-        "Express.js",
-        "Socket.IO",
-        "SSE",
-        "Prisma",
-        "Tailwind"
-      ]
+      "title": "Frameworks",
+      "tags": ["React", "Next.js", "Electron", "React Native", "Redux Toolkit", "Node.js", "Express", "Socket.IO", "Prisma", "Tailwind"]
     },
     {
-      "icon": "🗄️",
-      "title": "Databases",
-      "tags": ["PostgreSQL", "MongoDB", "MySQL"]
+      "title": "AI",
+      "tags": ["LLM tool calling", "MCP", "AI agents", "Streaming (SSE)"]
     },
     {
-      "icon": "🛠️",
-      "title": "Design & Tools",
-      "tags": ["Figma", "Docker", "Git", "VS Code"]
+      "title": "Databases & tools",
+      "tags": ["PostgreSQL", "MongoDB", "MySQL", "Git", "Docker", "Figma"]
     }
   ]
 }

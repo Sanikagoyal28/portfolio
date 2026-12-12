@@ -1,19 +1,19 @@
 {
   "paragraphs": [
     [
-      { "text": "I'm Sanika — a " },
-      { "text": "frontend engineer based in Bangalore", "emphasis": true },
-      { "text": " who builds fast, reliable interfaces and enjoys taking on the more challenging parts of a product: real-time systems, AI-driven experiences, and SDKs other teams build on." }
+      { "text": "I'm Sanika, a " },
+      { "text": "software engineer in Bangalore", "emphasis": true },
+      { "text": ". I enjoy building the more complex parts of a product: AI-powered experiences, apps that keep working offline, real-time features, and SDKs that other teams build on." }
     ],
     [
-      { "text": "I'm currently at " },
-      { "text": "Eka.care", "emphasis": true },
-      { "text": ", building AI-powered healthcare tools used by thousands of doctors every day. Before that, " },
+      { "text": "I work at " },
+      { "text": "Eka Care", "emphasis": true },
+      { "text": ", mostly on our web app. Lately that also means AI work: assistants that act on the user's data instead of only chatting. Before this, " },
       { "text": "internships and side projects", "emphasis": true },
-      { "text": " took me across e-commerce, social, and real-time apps — comfortable across the stack, but most at home in the frontend." }
+      { "text": " took me through e-commerce, social and real-time apps." }
     ],
     [
-      { "text": "I care about interfaces that feel effortless and code that's easy to live with. In the AI era, the frontend work I find most interesting is shaping live, streaming model output into something that feels instant, editable, and trustworthy." }
+      { "text": "I care about software that is fast and simple to use, and code that is easy for the next person to work on." }
     ],
     [
       { "text": "B.Tech in Computer Science", "emphasis": true },
@@ -21,9 +21,9 @@
     ]
   ],
   "facts": [
-    { "icon": "🏆", "text": "Top-5 finalist — PARADIGM E-Summit National Hackathon" },
-    { "icon": "⚡", "text": "Finalist — RedBricks Hackathon, Ashoka University" },
-    { "icon": "🧠", "text": "250+ DSA problems solved on LeetCode" },
-    { "icon": "🚀", "text": "Led a 45-member college software incubator" }
+    { "text": "Top-5 finalist, PARADIGM E-Summit National Hackathon" },
+    { "text": "Finalist, RedBricks Hackathon, Ashoka University" },
+    { "text": "250+ DSA problems solved on LeetCode" },
+    { "text": "Coordinated a 45-member college software incubator" }
   ]
 }

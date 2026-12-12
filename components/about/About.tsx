@@ -22,7 +22,7 @@ export default function About() {
         <div className="fact-list">
           {about.facts.map((fact, i) => (
             <Reveal key={fact.text} className="fact" delay={staggerDelay(i)}>
-              <span className="ico">{fact.icon}</span> {fact.text}
+              {fact.text}
             </Reveal>
           ))}
         </div>

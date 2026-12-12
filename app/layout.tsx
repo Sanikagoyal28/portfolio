@@ -26,20 +26,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sanika Goyal — Frontend Engineer",
+  title: "Sanika Goyal · Software Engineer",
   description:
-    "Frontend engineer building AI-powered clinical tools at Eka.care — voice-to-prescription products used by 10k+ doctors.",
+    "Software engineer in Bangalore working on web and desktop apps with React, TypeScript and Electron, and on LLM features with tool calling and MCP.",
   openGraph: {
-    title: "Sanika Goyal — Frontend Engineer",
+    title: "Sanika Goyal · Software Engineer",
     description:
-      "Frontend engineer building AI-powered clinical tools — React, TypeScript, Electron, and AI-native interfaces.",
+      "Software engineer working on web and desktop apps with React, TypeScript and Electron, and on LLM features with tool calling and MCP.",
     type: "website",
   },
   twitter: {
     card: "summary",
   },
   icons: {
-    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👩‍💻</text></svg>",
+    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2318233a'/><text x='50' y='66' font-family='Arial,sans-serif' font-size='46' font-weight='700' fill='%23f3f4f6' text-anchor='middle'>SG</text></svg>",
   },
 };
 

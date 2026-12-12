@@ -9,7 +9,7 @@ export interface TextSegment {
   text: string;
   /** Renders bold/strong in the page's foreground color. */
   emphasis?: boolean;
-  /** Renders in the teal accent color (the prototype's `.hl`). */
+  /** Renders in the accent color (the prototype's `.hl`). */
   highlight?: boolean;
 }
 
@@ -22,35 +22,26 @@ export interface SocialLink {
   icon: SocialIconKey;
 }
 
-/** A single token in the hero code card, mapped to a syntax-highlight class. */
-export interface CodeToken {
-  text: string;
-  /** tk=keyword, tv=variable, tp=property, ts=string, tu=punctuation. */
-  type?: "tk" | "tv" | "tp" | "ts" | "tu";
-}
-
-export interface CodeCard {
-  filename: string;
-  /** Flat token stream; whitespace/newlines are plain (untyped) tokens. */
-  tokens: CodeToken[];
-}
-
 export interface Profile {
   firstName: string;
   lastName: string;
-  /** Status pill text, e.g. "Frontend Engineer · Bangalore, India". */
+  /** Status pill text, e.g. "Software Engineer · Bangalore, India". */
   status: string;
   /** Rotating strings for the typewriter. */
   roles: string[];
   heroSub: TextSegment[];
   resumeUrl: string;
   socials: SocialLink[];
-  codeCard: CodeCard;
-  floatChips: string[];
+  now: NowCard;
+}
+
+/** The plain "Now" box on the right side of the hero. */
+export interface NowCard {
+  title: string;
+  items: { label: string; value: string }[];
 }
 
 export interface Fact {
-  icon: string;
   text: string;
 }
 
@@ -68,7 +59,6 @@ export interface ExperienceItem {
 }
 
 export interface SkillCategory {
-  icon: string;
   title: string;
   tags: string[];
 }
@@ -103,7 +93,6 @@ export interface ProjectItem {
 }
 
 export interface EducationItem {
-  icon: string;
   degree: string;
   period: string;
   school: string;
