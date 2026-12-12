@@ -2,7 +2,7 @@
   "firstName": "Sanika",
   "lastName": "Goyal",
   "status": "Software Engineer · Bangalore, India",
-  "roles": ["Software Engineer", "React · TypeScript · Electron", "LLM tool calling & MCP", "Real-time & streaming UIs"],
+  "roles": ["Software Engineer", "React · TypeScript · Electron", "Voice AI & Agentic workflows", "Real-time & streaming UIs"],
   "heroSub": [
     { "text": "I'm a software engineer at " },
     { "text": "Eka Care", "emphasis": true },
