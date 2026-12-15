@@ -116,9 +116,13 @@ export default function Effects() {
         const r = el.getBoundingClientRect();
         const dx = mx - (r.left + r.width / 2);
         const dy = my - (r.top + r.height / 2);
-        const reach = Math.max(r.width, r.height) / 2 + 40;
-        if (Math.abs(dx) < reach && Math.abs(dy) < reach) {
-          el.style.transform = `translate(${(dx * 0.22).toFixed(1)}px, ${(dy * 0.3).toFixed(1)}px)`;
+        // Pull only within a small margin around the element itself, and cap the
+        // movement, so wide elements (like the email) don't drift far.
+        const near = Math.abs(dx) < r.width / 2 + 24 && Math.abs(dy) < r.height / 2 + 24;
+        if (near) {
+          const tx = Math.max(-8, Math.min(8, dx * 0.2));
+          const ty = Math.max(-6, Math.min(6, dy * 0.3));
+          el.style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px)`;
           pulled.add(el);
         } else if (pulled.has(el)) {
           el.style.transform = "";
