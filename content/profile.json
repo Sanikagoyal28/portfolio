@@ -1,34 +1,19 @@
 {
   "firstName": "Sanika",
   "lastName": "Goyal",
-  "status": "Software Engineer · Bangalore, India",
-  "roles": ["Software Engineer", "React · TypeScript · Electron", "Voice AI & Agentic workflows", "Real-time & streaming UIs"],
+  "status": "Software Engineer at Eka Care",
+  "location": "Bangalore, IN",
+  "timeZone": "Asia/Kolkata",
   "heroSub": [
-    { "text": "I'm a software engineer at " },
-    { "text": "Eka Care", "emphasis": true },
-    { "text": ". I work on web and desktop apps, and on features that use LLMs through tool calling and MCP." }
+    { "text": "I build web and desktop apps at Eka Care — and the " },
+    { "text": "AI features", "highlight": true },
+    { "text": " that power them: assistants that act on real data, offline-first experiences, and SDKs other teams build on." }
   ],
   "resumeUrl": "https://drive.google.com/file/d/119CHQuORdpBhnw1hqTnt8DlEVIh6lm7O/view?usp=sharing",
+  "email": "sanikagoyal9@gmail.com",
   "socials": [
     { "label": "GitHub", "href": "https://github.com/Sanikagoyal28", "icon": "github" },
-    {
-      "label": "LinkedIn",
-      "href": "https://www.linkedin.com/in/sanika-goyal-092002252/",
-      "icon": "linkedin"
-    },
-    { "label": "LeetCode", "href": "https://leetcode.com/Sanika_goyal/", "icon": "leetcode" },
-    { "label": "Email", "href": "mailto:sanikagoyal9@gmail.com", "icon": "email" }
-  ],
-  "now": {
-    "title": "Now",
-    "items": [
-      { "label": "Role", "value": "Software Engineer at Eka Care" },
-      {
-        "label": "Working on",
-        "value": "Web frontend, and in-app AI assistants that use tools through MCP"
-      },
-      { "label": "Stack", "value": "React, TypeScript, Next.js, Electron" },
-      { "label": "Based in", "value": "Bangalore, India" }
-    ]
-  }
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sanika-goyal-092002252/", "icon": "linkedin" },
+    { "label": "LeetCode", "href": "https://leetcode.com/Sanika_goyal/", "icon": "leetcode" }
+  ]
 }

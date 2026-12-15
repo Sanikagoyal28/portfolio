@@ -1,69 +1,50 @@
-import Reveal from "@/components/common/Reveal";
-import RichText from "@/components/common/RichText";
-import SocialIcon from "@/components/common/SocialIcon";
 import { profile } from "@/data/content";
-import NowCard from "./NowCard";
-import TypewriterRole from "./TypewriterRole";
+import RichText from "@/components/common/RichText";
+import Clock from "@/components/common/Clock";
+import { CONTAINER } from "@/components/layout/Section";
+import HeroName from "./HeroName";
 
 export default function Hero() {
   return (
-    <header className="wrap">
-      <div className="hero-grid">
-        <div>
-          <div className="status">
-            <span className="dot" />
-            {profile.status}
-          </div>
-
-          <Reveal as="h1" delay={1}>
-            {profile.firstName}
-            <br />
-            <span className="grad-text">{profile.lastName}</span>
-          </Reveal>
-
-          <Reveal className="hero-role" delay={2}>
-            <TypewriterRole roles={profile.roles} />
-          </Reveal>
-
-          <Reveal as="p" className="hero-sub" delay={2}>
-            <RichText segments={profile.heroSub} />
-          </Reveal>
-
-          <Reveal className="hero-cta" delay={3}>
-            <a
-              className="btn-primary"
-              href={profile.resumeUrl}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Resume ↓
-            </a>
-            <div className="hero-socials">
-              {profile.socials.map((social) => {
-                const isMail = social.href.startsWith("mailto:");
-                return (
-                  <a
-                    key={social.label}
-                    className="icon-btn"
-                    href={social.href}
-                    aria-label={social.label}
-                    title={social.label}
-                    {...(isMail
-                      ? {}
-                      : { target: "_blank", rel: "noreferrer" })}
-                  >
-                    <SocialIcon icon={social.icon} />
-                  </a>
-                );
-              })}
-            </div>
-          </Reveal>
-        </div>
-
-        <Reveal className="hero-visual" delay={3}>
-          <NowCard card={profile.now} />
-        </Reveal>
+    <section id="top" className={`${CONTAINER} flex flex-col gap-10 pt-14 pb-[72px]`}>
+      <div
+        className="fade-up flex flex-wrap items-center justify-between gap-x-6 gap-y-2 font-mono text-xs tracking-[0.06em] text-muted uppercase"
+        style={{ animationDelay: "0.1s" }}
+      >
+        <span className="flex items-center gap-2.5">
+          <span aria-hidden="true" className="live-dot size-2 rounded-full bg-live" />
+          {profile.status}
+        </span>
+        <span>
+          {profile.location} · <Clock timeZone={profile.timeZone} /> IST
+        </span>
       </div>
-    </header>
+
+      <HeroName first={profile.firstName} last={profile.lastName} />
+
+      <div
+        className="fade-up flex flex-wrap items-end justify-between gap-x-16 gap-y-8"
+        style={{ animationDelay: "0.9s" }}
+      >
+        <p className="max-w-[580px] text-[clamp(18px,1.6vw,22px)] leading-normal tracking-[-0.01em] text-pretty">
+          <RichText segments={profile.heroSub} />
+        </p>
+        <div className="flex flex-col items-start gap-3.5 font-mono text-[13px]">
+          <div className="flex flex-wrap gap-x-5 gap-y-1">
+            {profile.socials.map((s) => (
+              <a key={s.label} href={s.href} target="_blank" rel="noopener" className="lnk ul mag text-muted">
+                {s.label} ↗
+              </a>
+            ))}
+            <a href={profile.resumeUrl} target="_blank" rel="noopener" className="lnk ul mag text-fg">
+              Résumé ↗
+            </a>
+          </div>
+          <a href="#about" className="lnk ul text-muted">
+            Scroll to explore ↓
+          </a>
+        </div>
+      </div>
+    </section>
   );
 }

@@ -1,29 +1,26 @@
 {
+  "heading": [
+    { "text": "Fast, simple software that the " },
+    { "text": "next person", "highlight": true },
+    { "text": " can maintain." }
+  ],
   "paragraphs": [
     [
-      { "text": "I'm Sanika, a " },
-      { "text": "software engineer in Bangalore", "emphasis": true },
-      { "text": ". I enjoy building the more complex parts of a product: AI-powered experiences, apps that keep working offline, real-time features, and SDKs that other teams build on." }
+      { "text": "I'm a software engineer at Eka Care in Bangalore, working on the main web app and the AI assistant inside it — an assistant that doesn't just chat, but acts on the user's own data.", "emphasis": true }
     ],
     [
-      { "text": "I work at " },
-      { "text": "Eka Care", "emphasis": true },
-      { "text": ", mostly on our web app. Lately that also means AI work: assistants that act on the user's data instead of only chatting. Before this, " },
-      { "text": "internships and side projects", "emphasis": true },
-      { "text": " took me through e-commerce, social and real-time apps." }
+      { "text": "I'm drawn to the complex corners of a product: AI-powered features, offline-capable apps, real-time systems and SDKs. Before Eka Care, internships and side projects took me through e-commerce, social and real-time apps." }
     ],
     [
-      { "text": "I care about software that is fast and simple to use, and code that is easy for the next person to work on." }
-    ],
-    [
-      { "text": "B.Tech in Computer Science", "emphasis": true },
-      { "text": " — Ajay Kumar Garg Engineering College (AKTU), Class of 2025 · CGPA 9.0/10." }
+      { "text": "What I care about most is software that feels fast, stays simple, and is easy for whoever works on it next." }
     ]
   ],
   "facts": [
-    { "text": "Top-5 finalist, PARADIGM E-Summit National Hackathon" },
-    { "text": "Finalist, RedBricks Hackathon, Ashoka University" },
-    { "text": "250+ DSA problems solved on LeetCode" },
-    { "text": "Coordinated a 45-member college software incubator" }
+    { "value": "9.0", "count": 9, "decimals": 1, "unit": "/10", "label": "CGPA, B.Tech Computer Science, AKGEC (AKTU) 2025" },
+    { "value": "Top 5", "count": 5, "prefix": "Top ", "label": "PARADIGM E-Summit National Hackathon" },
+    { "value": "Finalist", "label": "RedBricks Hackathon, Ashoka University" },
+    { "value": "250+", "count": 250, "suffix": "+", "label": "Data structures and algorithms problems on LeetCode" },
+    { "value": "45", "count": 45, "label": "Members coordinated at the college software incubator" },
+    { "value": "150+", "count": 150, "suffix": "+", "label": "Students taught in a competitive-programming workshop" }
   ]
 }

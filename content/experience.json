@@ -1,129 +1,130 @@
 {
   "items": [
     {
-      "role": "Software Engineer",
-      "company": "Eka Care",
-      "period": "Jun 2025 — Present",
-      "paragraphs": [
-        [
-          { "text": "Building and maintaining the product's main " },
-          { "text": "web app", "emphasis": true },
-          { "text": " in React, Next.js and TypeScript: live recording screens, results that stream in through the " },
-          { "text": "AG-UI protocol", "emphasis": true },
-          { "text": " as they are generated, and a rich-text editor for reviewing and editing documents." }
-        ],
-        [
-          { "text": "Developing an " },
-          { "text": "in-app AI assistant", "emphasis": true },
-          { "text": " that can read and edit a user's documents, run slash commands, and pull in data from other tools through " },
-          { "text": "MCP", "emphasis": true },
-          { "text": " connectors. Replies stream into the UI over SSE as they are generated." }
-        ],
-        [
-          { "text": "Architected an " },
-          { "text": "open-source JavaScript SDK", "emphasis": true },
-          { "text": " that lets other companies and government bodies add our recording and transcription flow to their own apps. Also designed an " },
-          { "text": "open protocol SDK", "emphasis": true },
-          { "text": " so any transcription engine can plug into any record system through one standard data format." }
-        ],
-        [
-          { "text": "Engineered the " },
-          { "text": "audio pipeline", "emphasis": true },
-          { "text": ": voice-activity detection so only real speech is captured, and chunked uploads that run in a " },
-          { "text": "shared worker", "emphasis": true },
-          { "text": " off the main thread, keeping recording smooth even through hour-long sessions." }
-        ],
-        [
-          { "text": "Also contributing to the " },
-          { "text": "Electron desktop app", "emphasis": true },
-          { "text": ", where I'm adding offline support: work is saved locally in SQLite and synced in the background once the user is back online." }
-        ]
-      ],
-      "tags": ["React", "Next.js", "TypeScript", "Electron", "SQLite", "MCP", "SSE", "Web Audio", "Web Workers", "SDK"]
+      "monogram": "EC",
+      "title": "Eka Care",
+      "subtitle": "Healthcare · Bangalore",
+      "period": "Dec 2024 — present",
+      "current": true,
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "period": "Jun 2025 — present",
+          "points": [
+            [
+              { "text": "Main web app.", "emphasis": true },
+              { "text": " Build and maintain it in React, Next.js and TypeScript — live recording screens, results streamed over the AG-UI (Agent–User Interaction) protocol, and a rich-text document editor." }
+            ],
+            [
+              { "text": "In-app AI assistant.", "emphasis": true },
+              { "text": " It edits documents, runs slash commands and reaches other tools through MCP (Model Context Protocol), streaming its replies over SSE (Server-Sent Events)." }
+            ],
+            [
+              { "text": "Open-source SDKs.", "emphasis": true },
+              { "text": " Designed a JavaScript SDK (software development kit) that lets other organisations embed Eka's recording and transcription flow, plus an open protocol SDK for plugging transcription engines into record systems." }
+            ],
+            [
+              { "text": "Voice-enabled workflows.", "emphasis": true },
+              { "text": " Built the audio pipeline that powers them — voice-activity detection and chunked uploads in a shared web worker — so doctors can speak through long consultations without a hitch while their words become structured clinical notes." }
+            ],
+            [
+              { "text": "Desktop app.", "emphasis": true },
+              { "text": " Added offline support to the Electron app, with local SQLite storage and background sync." }
+            ]
+          ],
+          "impact": [
+            { "value": "2", "label": "open-source SDKs" },
+            { "value": "Offline", "label": "desktop app" },
+            { "value": "MCP", "label": "AI assistant" }
+          ],
+          "tags": ["Voice AI", "Agentic workflows", "MCP", "AG-UI", "SSE", "React", "Next.js", "TypeScript", "Web Workers", "Electron", "SQLite"]
+        },
+        {
+          "title": "Software Engineer Intern",
+          "period": "Dec 2024 — May 2025",
+          "transition": "Joined full-time · Jun 2025",
+          "points": [
+            [
+              { "text": "Chrome extension.", "emphasis": true },
+              { "text": " Built Eka Care's extension and made it easy for external record systems to launch it from inside their own apps, using window events." }
+            ],
+            [
+              { "text": "Agentic form-filling.", "emphasis": true },
+              { "text": " Used agentic AI loops that learn an external system's structure once, save its schema, then fill in data with a single click." }
+            ]
+          ],
+          "impact": [{ "value": "1-click", "label": "data entry" }],
+          "tags": ["Chrome Extensions", "AI agents", "LLM tool calling"]
+        }
+      ]
     },
     {
-      "role": "Software Engineer (Intern)",
-      "company": "Eka Care",
-      "period": "Dec 2024 — May 2025",
-      "paragraphs": [
-        [
-          { "text": "Built the product's " },
-          { "text": "Chrome extension", "emphasis": true },
-          { "text": ", and made it easy for external record systems to integrate with it directly: they open the extension from inside their own app through simple window events, so users never have to leave the tool they already work in." }
-        ],
-        [
-          { "text": "Used " },
-          { "text": "agentic AI loops", "emphasis": true },
-          { "text": " to integrate with external record systems without any work from their side: the agent learns a system's structure once, saves its schema, and fills data into it in a single click." }
-        ]
-      ],
-      "tags": ["React", "TypeScript", "Chrome Extension", "AI Agents"]
+      "monogram": "PI",
+      "title": "Frontend Developer Intern",
+      "subtitle": "Pythonist India · Remote",
+      "period": "Aug 2023 — Apr 2024",
+      "roles": [
+        {
+          "points": [
+            [
+              { "text": "Built a 10+ page, multi-store e-commerce site for the Saudi Arabian market — responsive throughout, with the TOROD shipping API integrated." }
+            ],
+            [
+              { "text": "Added full English and Arabic support with i18next, and a Google Maps address flow that " },
+              { "text": "cut delivery errors by 40%", "emphasis": true },
+              { "text": "." }
+            ]
+          ],
+          "impact": [
+            { "value": "40%", "label": "fewer delivery errors" },
+            { "value": "10+", "label": "pages" },
+            { "value": "2", "label": "languages" }
+          ],
+          "tags": ["i18next", "Google Maps API", "TOROD API"]
+        }
+      ]
     },
     {
-      "role": "Frontend Developer (Intern)",
-      "company": "Pythonist India",
-      "period": "Aug 2023 — Apr 2024 · Remote",
-      "paragraphs": [
-        [
-          { "text": "Developed a multi-store e-commerce website " },
-          { "text": "(10+ pages)", "highlight": true },
-          { "text": " for the Saudi Arabian market with responsive design and " },
-          { "text": "TOROD", "emphasis": true },
-          { "text": " shipping-API integration." }
-        ],
-        [
-          { "text": "Implemented full English/Arabic bilingual support with " },
-          { "text": "i18next", "emphasis": true },
-          { "text": ", and integrated a Google Maps–based address flow that " },
-          { "text": "reduced delivery errors by 40%", "highlight": true },
-          { "text": "." }
-        ]
-      ],
-      "tags": ["React", "Tailwind", "Node.js", "i18n", "Maps API"]
+      "monogram": "SI",
+      "title": "React Developer Intern",
+      "subtitle": "Stellar Innovation · Remote, Qatar",
+      "period": "Jun — Jul 2023",
+      "roles": [
+        {
+          "points": [
+            [
+              { "text": "Turned the Figma designs into the company website's React interface, with responsive layouts across devices." }
+            ]
+          ],
+          "tags": ["React", "Figma"]
+        }
+      ]
     },
     {
-      "role": "React Developer (Intern)",
-      "company": "Stellar Innovation",
-      "period": "Jun 2023 — Jul 2023 · Remote, Qatar",
-      "paragraphs": [
-        [
-          { "text": "Developed the company website's interface in " },
-          { "text": "React", "emphasis": true },
-          { "text": ", translating " },
-          { "text": "Figma", "emphasis": true },
-          { "text": " designs into a responsive, cross-device experience and collaborating closely on design implementation to deliver a cohesive online presence." }
-        ]
-      ],
-      "tags": ["React", "Bootstrap", "Figma"]
-    },
-    {
-      "role": "Web Developer",
-      "company": "Software Incubator (SDC-SI)",
+      "monogram": "SDC",
+      "title": "Web Developer",
+      "subtitle": "Software Incubator (SDC-SI) · AKGEC",
       "period": "Nov 2022 — Jul 2025",
-      "paragraphs": [
-        [
-          { "text": "Coordinated a " },
-          { "text": "45-member team", "highlight": true },
-          { "text": " at the college's " },
-          { "text": "R&D center", "emphasis": true },
-          { "text": ", organizing technical events and maintaining diverse projects for the institution and external partners." }
-        ],
-        [
-          { "text": "Spearheaded a department-assigned website for a " },
-          { "text": "national-level", "emphasis": true },
-          { "text": " paper-submission competition, delivered within a tight " },
-          { "text": "25–30 day", "highlight": true },
-          { "text": " deadline." }
-        ],
-        [
-          { "text": "Organized a " },
-          { "text": "competitive-programming workshop", "emphasis": true },
-          { "text": " for " },
-          { "text": "150+ students", "highlight": true },
-          { "text": " with a team of 50, running DSA and CP sessions to sharpen peers' coding skills." }
-        ]
-      ],
-      "tags": ["React", "HTML5", "CSS", "JavaScript"]
+      "roles": [
+        {
+          "points": [
+            [
+              { "text": "Coordinated a 45-member team at the college R&D centre, running technical events and maintaining projects for the institution and its partners." }
+            ],
+            [
+              { "text": "Built the website for a national paper-submission competition in 25–30 days — it became Scrolls, below." }
+            ],
+            [
+              { "text": "Ran a competitive-programming workshop for 150+ students with a team of 50." }
+            ]
+          ],
+          "impact": [
+            { "value": "45", "label": "member team" },
+            { "value": "150+", "label": "students taught" },
+            { "value": "25–30", "label": "day build" }
+          ]
+        }
+      ]
     }
   ]
 }
