@@ -13,7 +13,7 @@
   "email": "sanikagoyal9@gmail.com",
   "socials": [
     { "label": "GitHub", "href": "https://github.com/Sanikagoyal28", "icon": "github" },
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sanika-goyal-092002252/", "icon": "linkedin" },
-    { "label": "LeetCode", "href": "https://leetcode.com/Sanika_goyal/", "icon": "leetcode" }
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sanikagoyal/", "icon": "linkedin" },
+    { "label": "LeetCode", "href": "https://leetcode.com/Sanika_goyal/", "icon": "leetcode", "inHero": false }
   ]
 }

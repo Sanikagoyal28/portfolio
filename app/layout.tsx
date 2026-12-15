@@ -27,22 +27,23 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const SITE_URL = "https://sanikagoyal28.github.io/portfolio/";
+
 const description =
   "Software engineer at Eka Care in Bangalore, building web and desktop apps and the AI features inside them: voice AI, agentic workflows, MCP and offline-first experiences.";
 
 export const metadata: Metadata = {
   title: "Sanika Goyal · Software Engineer",
   description,
+  // The favicon is app/icon.svg (Next.js file convention).
   openGraph: {
     title: "Sanika Goyal · Software Engineer",
     description,
     type: "website",
+    url: SITE_URL,
   },
   twitter: {
     card: "summary",
-  },
-  icons: {
-    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111114'/><text x='50' y='66' font-family='Arial,sans-serif' font-size='46' font-weight='700' fill='%239d8cff' text-anchor='middle'>SG</text></svg>",
   },
 };
 

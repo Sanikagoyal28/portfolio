@@ -20,6 +20,8 @@ export interface SocialLink {
   label: string;
   href: string;
   icon: SocialIconKey;
+  /** Set false to show the link only in the contact section, not the hero. */
+  inHero?: boolean;
 }
 
 export interface Profile {
