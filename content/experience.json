@@ -12,32 +12,87 @@
           "period": "Jun 2025 — present",
           "points": [
             [
-              { "text": "Main web app.", "emphasis": true },
-              { "text": " Build and maintain it in React, Next.js and TypeScript — live recording screens, results streamed over the AG-UI (Agent–User Interaction) protocol, and a rich-text document editor." }
+              {
+                "text": "Main web app.",
+                "emphasis": true
+              },
+              {
+                "text": " Build and maintain it in React, Next.js and TypeScript: live recording screens, results streamed over the AG-UI (Agent–User Interaction) protocol, and a rich-text document editor."
+              }
             ],
             [
-              { "text": "In-app AI assistant.", "emphasis": true },
-              { "text": " It edits documents, runs slash commands and reaches other tools through MCP (Model Context Protocol), streaming its replies over SSE (Server-Sent Events)." }
+              {
+                "text": "Ask AI.",
+                "emphasis": true
+              },
+              {
+                "text": " Instead of hunting through menus, a doctor just asks, like “add a follow-up in two weeks”, and Ask AI edits the note or takes the action, streaming its reply live. Built on LLM (Large Language Model) tool calling and MCP (Model Context Protocol)."
+              }
             ],
             [
-              { "text": "Open-source SDKs.", "emphasis": true },
-              { "text": " Designed a JavaScript SDK (software development kit) that lets other organisations embed Eka's recording and transcription flow, plus an open protocol SDK for plugging transcription engines into record systems." }
+              {
+                "text": "Open-source SDKs.",
+                "emphasis": true
+              },
+              {
+                "text": " Designed the architecture of the Med Scribe Alliance SDK (Software Development Kit), which lets any EMR (Electronic Medical Record) add AI scribing through the FHIR (Fast Healthcare Interoperability Resources) standard. Also built a JavaScript SDK to embed Eka's recording flow."
+              }
             ],
             [
-              { "text": "Voice-enabled workflows.", "emphasis": true },
-              { "text": " Built the audio pipeline that powers them — voice-activity detection and chunked uploads in a shared web worker — so doctors can speak through long consultations without a hitch while their words become structured clinical notes." }
+              {
+                "text": "Voice-enabled workflows.",
+                "emphasis": true
+              },
+              {
+                "text": " A doctor talks with a patient, and within seconds the conversation becomes structured clinical notes and a prescription. Voice activity detection and audio uploads run in a service worker, so the screen never stutters, even an hour in."
+              }
             ],
             [
-              { "text": "Desktop app.", "emphasis": true },
-              { "text": " Added offline support to the Electron app, with local SQLite storage and background sync." }
+              {
+                "text": "Offline-first desktop app.",
+                "emphasis": true
+              },
+              {
+                "text": " Clinics don't always have internet, but recording never stops. EkaScribe Desktop runs on macOS and Windows, and a crash-safe sync engine uploads every session once it's back online."
+              }
+            ],
+            [
+              {
+                "text": "Performance.",
+                "emphasis": true
+              },
+              {
+                "text": " The app feels faster everywhere: patient search dropped from 134 ms to 11 ms per keystroke, bundles are 12–51% smaller, and an hour-long recording triggers 55k+ fewer re-renders."
+              }
             ]
           ],
           "impact": [
-            { "value": "2", "label": "open-source SDKs" },
-            { "value": "Offline", "label": "desktop app" },
-            { "value": "MCP", "label": "AI assistant" }
+            {
+              "value": "2",
+              "label": "open-source SDKs"
+            },
+            {
+              "value": "12×",
+              "label": "faster patient search"
+            },
+            {
+              "value": "MCP",
+              "label": "AI assistant"
+            }
           ],
-          "tags": ["Voice AI", "Agentic workflows", "MCP", "AG-UI", "SSE", "React", "Next.js", "TypeScript", "Web Workers", "Electron", "SQLite"]
+          "tags": [
+            "Voice AI",
+            "Agentic workflows",
+            "MCP",
+            "AG-UI",
+            "SSE",
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Web Workers",
+            "Electron",
+            "SQLite"
+          ]
         },
         {
           "title": "Software Engineer Intern",
@@ -45,16 +100,53 @@
           "transition": "Joined full-time · Jun 2025",
           "points": [
             [
-              { "text": "Chrome extension.", "emphasis": true },
-              { "text": " Built Eka Care's extension and made it easy for external record systems to launch it from inside their own apps, using window events." }
+              {
+                "text": "Chrome extension.",
+                "emphasis": true
+              },
+              {
+                "text": " Doctors can record a consultation right from their browser. Built EkaScribe's Chrome extension from scratch, with a React UI and audio recording inside the extension."
+              }
             ],
             [
-              { "text": "Agentic form-filling.", "emphasis": true },
-              { "text": " Used agentic AI loops that learn an external system's structure once, save its schema, then fill in data with a single click." }
+              {
+                "text": "EMR integrations.",
+                "emphasis": true
+              },
+              {
+                "text": " Partner EMRs open the extension from inside their own apps, with no switching windows. It now has 5k+ installs."
+              }
+            ],
+            [
+              {
+                "text": "Agentic form-filling.",
+                "emphasis": true
+              },
+              {
+                "text": " Data entry into an external system takes a single click. AI loops learn its structure once, save the schema, and fill in data from then on."
+              }
+            ],
+            [
+              {
+                "text": "ABHA sign-in.",
+                "emphasis": true
+              },
+              {
+                "text": " Users sign in to the PHR (Personal Health Record) and Doctor apps with their national health ID, through ABHA (Ayushman Bharat Health Account) login."
+              }
             ]
           ],
-          "impact": [{ "value": "1-click", "label": "data entry" }],
-          "tags": ["Chrome Extensions", "AI agents", "LLM tool calling"]
+          "impact": [
+            {
+              "value": "1-click",
+              "label": "data entry"
+            }
+          ],
+          "tags": [
+            "Chrome Extensions",
+            "AI agents",
+            "LLM tool calling"
+          ]
         }
       ]
     },
@@ -67,20 +159,43 @@
         {
           "points": [
             [
-              { "text": "Built a 10+ page, multi-store e-commerce site for the Saudi Arabian market — responsive throughout, with the TOROD shipping API integrated." }
+              {
+                "text": "Bilingual storefront.",
+                "emphasis": true
+              },
+              {
+                "text": " Shoppers in Saudi Arabia browse a multi-store site in English or Arabic. TOROD shipping APIs (Application Programming Interfaces) handle order delivery."
+              }
             ],
             [
-              { "text": "Added full English and Arabic support with i18next, and a Google Maps address flow that " },
-              { "text": "cut delivery errors by 40%", "emphasis": true },
-              { "text": "." }
+              {
+                "text": "Address flow.",
+                "emphasis": true
+              },
+              {
+                "text": " Fewer orders go to the wrong place. Google Maps address entry cut delivery errors by 40%."
+              }
             ]
           ],
           "impact": [
-            { "value": "40%", "label": "fewer delivery errors" },
-            { "value": "10+", "label": "pages" },
-            { "value": "2", "label": "languages" }
+            {
+              "value": "40%",
+              "label": "fewer delivery errors"
+            },
+            {
+              "value": "10+",
+              "label": "pages"
+            },
+            {
+              "value": "2",
+              "label": "languages"
+            }
           ],
-          "tags": ["i18next", "Google Maps API", "TOROD API"]
+          "tags": [
+            "i18next",
+            "Google Maps API",
+            "TOROD API"
+          ]
         }
       ]
     },
@@ -93,10 +208,19 @@
         {
           "points": [
             [
-              { "text": "Turned the Figma designs into the company website's React interface, with responsive layouts across devices." }
+              {
+                "text": "Company website.",
+                "emphasis": true
+              },
+              {
+                "text": " Turned the Figma designs into the company website's React interface, with layouts that hold up on every screen size."
+              }
             ]
           ],
-          "tags": ["React", "Figma"]
+          "tags": [
+            "React",
+            "Figma"
+          ]
         }
       ]
     },
@@ -109,19 +233,34 @@
         {
           "points": [
             [
-              { "text": "Coordinated a 45-member team at the college R&D centre, running technical events and maintaining projects for the institution and its partners." }
+              {
+                "text": "Coordinated a 45-member team at the college R&D centre, running technical events and maintaining projects for the institution and its partners."
+              }
             ],
             [
-              { "text": "Built the website for a national paper-submission competition in 25–30 days — it became Scrolls, below." }
+              {
+                "text": "Built the website for a national paper-submission competition in 25–30 days — it became Scrolls, below."
+              }
             ],
             [
-              { "text": "Ran a competitive-programming workshop for 150+ students with a team of 50." }
+              {
+                "text": "Ran a competitive-programming workshop for 150+ students with a team of 50."
+              }
             ]
           ],
           "impact": [
-            { "value": "45", "label": "member team" },
-            { "value": "150+", "label": "students taught" },
-            { "value": "25–30", "label": "day build" }
+            {
+              "value": "45",
+              "label": "member team"
+            },
+            {
+              "value": "150+",
+              "label": "students taught"
+            },
+            {
+              "value": "25–30",
+              "label": "day build"
+            }
           ]
         }
       ]

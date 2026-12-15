@@ -41,9 +41,12 @@ export const metadata: Metadata = {
     description,
     type: "website",
     url: SITE_URL,
+    // Link-preview image for LinkedIn, Slack, X… (1200×630, public/og.png).
+    images: [{ url: `${SITE_URL}og.png`, width: 1200, height: 630, alt: "Sanika Goyal — portfolio" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: [`${SITE_URL}og.png`],
   },
 };
 

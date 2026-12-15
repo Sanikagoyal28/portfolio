@@ -87,6 +87,17 @@ export interface EducationItem {
   gpa?: string;
 }
 
+export interface ProjectImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  /** Which part of the image stays visible in the fixed 16:9 frame (CSS object-position). Default "center top". */
+  position?: string;
+  /** Optional enlargement from `position`, e.g. 1.15 to crop out a corner. */
+  zoom?: number;
+}
+
 export interface ProjectLinks {
   live?: string;
   source?: string;
@@ -104,6 +115,7 @@ export interface ProjectItem {
   /** Filter categories, e.g. ["Real-time", "Full-stack"]. */
   categories: string[];
   links: ProjectLinks;
+  image?: ProjectImage;
 }
 
 export interface SkillGroup {

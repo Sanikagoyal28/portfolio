@@ -5,15 +5,35 @@
   "location": "Bangalore, IN",
   "timeZone": "Asia/Kolkata",
   "heroSub": [
-    { "text": "I build web and desktop apps at Eka Care — and the " },
-    { "text": "AI features", "highlight": true },
-    { "text": " that power them: assistants that act on real data, offline-first experiences, and SDKs other teams build on." }
+    {
+      "text": "I build web and desktop apps at Eka Care — and the "
+    },
+    {
+      "text": "AI features",
+      "highlight": true
+    },
+    {
+      "text": " that power them: assistants that act on real data, offline-first experiences, and SDKs other teams build on."
+    }
   ],
-  "resumeUrl": "https://drive.google.com/file/d/119CHQuORdpBhnw1hqTnt8DlEVIh6lm7O/view?usp=sharing",
+  "resumeUrl": "https://drive.google.com/file/d/1KQklSbPpCEuizpLZ7stwLgiQNRwchIKf/view?usp=sharing",
   "email": "sanikagoyal9@gmail.com",
   "socials": [
-    { "label": "GitHub", "href": "https://github.com/Sanikagoyal28", "icon": "github" },
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sanikagoyal/", "icon": "linkedin" },
-    { "label": "LeetCode", "href": "https://leetcode.com/Sanika_goyal/", "icon": "leetcode", "inHero": false }
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Sanikagoyal28",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/sanikagoyal/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "LeetCode",
+      "href": "https://leetcode.com/Sanika_goyal/",
+      "icon": "leetcode",
+      "inHero": false
+    }
   ]
 }
