@@ -4,12 +4,12 @@
  * updated without touching component code.
  */
 
-/** A run of text with optional inline styling. Replaces raw <em>/<span> HTML. */
+/** A run of text with optional inline styling. */
 export interface TextSegment {
   text: string;
-  /** Renders bold/strong in the page's foreground color. */
+  /** Renders in the page's foreground color (stronger than body copy). */
   emphasis?: boolean;
-  /** Renders in the accent color (the prototype's `.hl`). */
+  /** Renders as the serif-italic accent used for highlighted words. */
   highlight?: boolean;
 }
 
@@ -25,71 +25,57 @@ export interface SocialLink {
 export interface Profile {
   firstName: string;
   lastName: string;
-  /** Status pill text, e.g. "Software Engineer · Bangalore, India". */
+  /** Line above the name, e.g. "Software Engineer at Eka Care". */
   status: string;
-  /** Rotating strings for the typewriter. */
-  roles: string[];
+  /** Shown next to the live clock, e.g. "Bangalore, IN". */
+  location: string;
+  /** IANA time zone for the live clock. */
+  timeZone: string;
+  /** Hero line under the name. */
   heroSub: TextSegment[];
   resumeUrl: string;
+  email: string;
   socials: SocialLink[];
-  now: NowCard;
 }
 
-/** The plain "Now" box on the right side of the hero. */
-export interface NowCard {
-  title: string;
-  items: { label: string; value: string }[];
-}
-
-export interface Fact {
-  text: string;
+/** A number-and-label pair. `count` makes the number animate up on scroll. */
+export interface Metric {
+  value: string;
+  label: string;
+  count?: number;
+  decimals?: number;
+  prefix?: string;
+  suffix?: string;
+  /** Small muted text after the number, e.g. "/10". */
+  unit?: string;
 }
 
 export interface About {
+  heading: TextSegment[];
   paragraphs: TextSegment[][];
-  facts: Fact[];
+  facts: Metric[];
 }
 
-export interface ExperienceItem {
-  role: string;
-  company: string;
+export interface ExperienceRole {
+  /** Omit for single-role entries, where the entry title is the role. */
+  title?: string;
+  period?: string;
+  /** Small label shown above this role, e.g. "Joined full-time · Jun 2025". */
+  transition?: string;
+  /** Bullet points; an `emphasis` segment at the start reads as a lead-in. */
+  points: TextSegment[][];
+  impact?: Metric[];
+  tags?: string[];
+}
+
+export interface ExperienceEntry {
+  /** Short initials shown in the badge, e.g. "EC". */
+  monogram: string;
+  title: string;
+  subtitle: string;
   period: string;
-  paragraphs: TextSegment[][];
-  tags: string[];
-}
-
-export interface SkillCategory {
-  title: string;
-  tags: string[];
-}
-
-export interface ProjectImage {
-  src: string;
-  alt: string;
-}
-
-/** A project's outbound link, rendered as an icon in the card header. */
-export interface ProjectLink {
-  type: "github" | "live";
-  href: string;
-}
-
-export interface ProjectItem {
-  title: string;
-  description: string;
-  /** Bullet highlights; each is a rich-text run so words can be emphasized. */
-  highlights: TextSegment[][];
-  tags: string[];
-  /** Background gradient variant: "pv-1" | "pv-2" | "pv-3" | "pv-4". */
-  visualVariant: string;
-  /** Destination the visual (thumbnail) links to. */
-  visualHref: string;
-  /** GitHub / live links shown as icons next to the title. */
-  links: ProjectLink[];
-  /** Optional thumbnail; falls back to the glyph when absent. */
-  image?: ProjectImage;
-  /** Optional decorative wordmark shown behind/instead of the image. */
-  glyph?: string;
+  current?: boolean;
+  roles: ExperienceRole[];
 }
 
 export interface EducationItem {
@@ -99,8 +85,40 @@ export interface EducationItem {
   gpa?: string;
 }
 
+export interface ProjectLinks {
+  live?: string;
+  source?: string;
+}
+
+export interface ProjectItem {
+  name: string;
+  /** Small label above the name, e.g. "Real-time · AI". */
+  kind: string;
+  tagline: string;
+  description: string;
+  highlights: TextSegment[][];
+  stats: Metric[];
+  tags: string[];
+  /** Filter categories, e.g. ["Real-time", "Full-stack"]. */
+  categories: string[];
+  links: ProjectLinks;
+}
+
+export interface SkillGroup {
+  title: string;
+  badge: string;
+  note: string;
+  tags: string[];
+}
+
+export interface Skills {
+  heading: TextSegment[];
+  /** Words in the scrolling strip. */
+  marquee: string[];
+  groups: SkillGroup[];
+}
+
 export interface Contact {
-  heading: string;
+  heading: TextSegment[];
   body: string;
-  email: string;
 }

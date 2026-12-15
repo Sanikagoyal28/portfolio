@@ -1,69 +1,35 @@
-"use client";
-
-import { useState } from "react";
+import { profile } from "@/data/content";
+import { CONTAINER } from "@/components/layout/Section";
+import CommandPalette from "./CommandPalette";
 import ThemeToggle from "./ThemeToggle";
 
-/** In-page section anchors shown in the floating nav. */
-const NAV_LINKS = [
-  { label: "About", href: "#about" },
-  { label: "Experience", href: "#experience" },
-  { label: "Education", href: "#education" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
+const LINKS = [
+  { href: "#about", label: "About" },
+  { href: "#experience", label: "Experience" },
+  { href: "#work", label: "Work" },
+  { href: "#toolkit", label: "Toolkit" },
+  { href: "#contact", label: "Contact" },
 ];
 
-/** Fixed pill navigation: logo, section links, and the theme toggle.
- *  On mobile the links collapse into a hamburger dropdown so every tab stays
- *  reachable. */
 export default function Nav() {
-  const [open, setOpen] = useState(false);
-
   return (
-    <nav>
-      <a className="logo" href="#" onClick={() => setOpen(false)}>
-        <span>sanika</span>.dev
-      </a>
-
-      <div className={`nav-links${open ? " open" : ""}`}>
-        {NAV_LINKS.map((link) => (
-          <a key={link.href} href={link.href} onClick={() => setOpen(false)}>
-            {link.label}
-          </a>
-        ))}
-      </div>
-
-      <div className="nav-actions">
-        <button
-          type="button"
-          className="nav-toggle"
-          aria-label={open ? "Close menu" : "Open menu"}
-          aria-expanded={open}
-          onClick={() => setOpen((o) => !o)}
-        >
-          {open ? (
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M6 6l12 12M18 6L6 18"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                fill="none"
-              />
-            </svg>
-          ) : (
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M4 7h16M4 12h16M4 17h16"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                fill="none"
-              />
-            </svg>
-          )}
-        </button>
-        <ThemeToggle />
-      </div>
-    </nav>
+    <header className="sticky top-0 z-30 border-b border-line bg-[color-mix(in_srgb,var(--bg)_82%,transparent)] backdrop-blur-[14px]">
+      <nav aria-label="Main" className={`${CONTAINER} flex flex-wrap items-center justify-between gap-x-8 gap-y-2 py-3`}>
+        <a href="#top" className="flex min-h-11 items-center text-[15px] font-semibold tracking-[-0.01em]">
+          {profile.firstName} {profile.lastName}
+        </a>
+        <div className="order-3 -mb-1 flex w-full items-center gap-x-6 overflow-x-auto text-sm whitespace-nowrap [scrollbar-width:none] md:order-none md:mb-0 md:w-auto md:gap-x-7 md:overflow-visible">
+          {LINKS.map((link) => (
+            <a key={link.href} href={link.href} className="lnk flex min-h-10 items-center text-muted md:min-h-11">
+              {link.label}
+            </a>
+          ))}
+        </div>
+        <div className="flex items-center gap-2">
+          <CommandPalette />
+          <ThemeToggle />
+        </div>
+      </nav>
+    </header>
   );
 }

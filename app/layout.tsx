@@ -1,20 +1,22 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+import { Inter, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import ThemeProvider from "@/components/providers/ThemeProvider";
-import Background from "@/components/common/Background";
+import Effects from "@/components/common/Effects";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
-
+// Inter loads as a variable font (no fixed weights), so the hero name can
+// animate smoothly between weights.
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  display: "swap",
+});
+
+const instrumentSerif = Instrument_Serif({
+  variable: "--font-instrument-serif",
+  subsets: ["latin"],
+  weight: "400",
+  style: "italic",
   display: "swap",
 });
 
@@ -25,21 +27,22 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const description =
+  "Software engineer at Eka Care in Bangalore, building web and desktop apps and the AI features inside them: voice AI, agentic workflows, MCP and offline-first experiences.";
+
 export const metadata: Metadata = {
   title: "Sanika Goyal · Software Engineer",
-  description:
-    "Software engineer in Bangalore working on web and desktop apps with React, TypeScript and Electron, and on LLM features with tool calling and MCP.",
+  description,
   openGraph: {
     title: "Sanika Goyal · Software Engineer",
-    description:
-      "Software engineer working on web and desktop apps with React, TypeScript and Electron, and on LLM features with tool calling and MCP.",
+    description,
     type: "website",
   },
   twitter: {
     card: "summary",
   },
   icons: {
-    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2318233a'/><text x='50' y='66' font-family='Arial,sans-serif' font-size='46' font-weight='700' fill='%23f3f4f6' text-anchor='middle'>SG</text></svg>",
+    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111114'/><text x='50' y='66' font-family='Arial,sans-serif' font-size='46' font-weight='700' fill='%239d8cff' text-anchor='middle'>SG</text></svg>",
   },
 };
 
@@ -51,12 +54,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${inter.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
-      <body>
+      <body className="isolate">
         <ThemeProvider>
-          <Background />
+          <Effects />
           {children}
         </ThemeProvider>
       </body>

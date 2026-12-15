@@ -14,17 +14,17 @@ import contactJson from "@/content/contact.json";
 import type {
   Profile,
   About,
-  ExperienceItem,
+  ExperienceEntry,
   EducationItem,
-  SkillCategory,
+  Skills,
   ProjectItem,
   Contact,
 } from "./types";
 
 export const profile = profileJson as Profile;
 export const about = aboutJson as About;
-export const experience = experienceJson.items as ExperienceItem[];
+export const experience = experienceJson.items as ExperienceEntry[];
 export const education = educationJson.items as EducationItem[];
-export const skills = skillsJson.categories as SkillCategory[];
+export const skills = skillsJson as Skills;
 export const projects = projectsJson.items as ProjectItem[];
 export const contact = contactJson as Contact;

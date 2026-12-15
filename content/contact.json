@@ -1,5 +1,7 @@
 {
-  "heading": "Get in touch",
-  "body": "Feel free to reach out about work, a project, or anything you saw here.",
-  "email": "sanikagoyal9@gmail.com"
+  "heading": [
+    { "text": "Let's " },
+    { "text": "talk.", "highlight": true }
+  ],
+  "body": "About a role, a project, or something you're building with AI in it — my inbox is open."
 }

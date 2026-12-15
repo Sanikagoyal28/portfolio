@@ -1,20 +1,33 @@
 {
-  "categories": [
+  "heading": [
+    { "text": "Frontend first, full stack " },
+    { "text": "when it counts.", "highlight": true }
+  ],
+  "marquee": ["React", "Next.js", "TypeScript", "Electron", "MCP", "LLM tool calling", "Socket.IO", "Redux Toolkit", "Node.js", "Prisma", "PostgreSQL", "Tailwind"],
+  "groups": [
     {
-      "title": "Languages",
-      "tags": ["TypeScript", "JavaScript", "C++", "C", "HTML", "CSS"]
-    },
-    {
-      "title": "Frameworks",
-      "tags": ["React", "Next.js", "Electron", "React Native", "Redux Toolkit", "Node.js", "Express", "Socket.IO", "Prisma", "Tailwind"]
+      "title": "Frontend",
+      "badge": "Main focus",
+      "note": "Eka Care's main web app, and every project on this page.",
+      "tags": ["React", "Next.js", "TypeScript", "JavaScript", "Redux Toolkit", "Tailwind", "React Native", "HTML", "CSS", "i18next"]
     },
     {
       "title": "AI",
-      "tags": ["LLM tool calling", "MCP", "AI agents", "Streaming (SSE)"]
+      "badge": "Assistants & agents",
+      "note": "The in-app assistant and agentic integrations at Eka Care; AI quiz drafting in Buzzr.",
+      "tags": ["LLM tool calling", "MCP", "AI agents", "AG-UI", "SSE streaming"]
     },
     {
-      "title": "Databases & tools",
-      "tags": ["PostgreSQL", "MongoDB", "MySQL", "Git", "Docker", "Figma"]
+      "title": "Desktop & real-time",
+      "badge": "Offline & live",
+      "note": "The offline Electron app and audio pipeline; live play in Buzzr, chat in Tweeter, updates in Edumate.",
+      "tags": ["Electron", "SQLite", "Web Workers", "Socket.IO", "WebSockets", "Chrome Extensions"]
+    },
+    {
+      "title": "Backend & tooling",
+      "badge": "When it counts",
+      "note": "The APIs and data behind Buzzr and Tweeter, plus the everyday tools.",
+      "tags": ["Node.js", "Express", "Prisma", "PostgreSQL", "MongoDB", "MySQL", "AWS EC2", "Docker", "Git", "Figma", "C++", "C"]
     }
   ]
 }
