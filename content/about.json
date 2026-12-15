@@ -1,26 +1,70 @@
 {
   "heading": [
-    { "text": "Fast, simple software that the " },
-    { "text": "next person", "highlight": true },
-    { "text": " can maintain." }
+    {
+      "text": "Fast, simple software that the "
+    },
+    {
+      "text": "next person",
+      "highlight": true
+    },
+    {
+      "text": " can maintain."
+    }
   ],
   "paragraphs": [
     [
-      { "text": "I'm a software engineer at Eka Care in Bangalore, working on the main web app and the AI assistant inside it — an assistant that doesn't just chat, but acts on the user's own data.", "emphasis": true }
+      {
+        "text": "I'm a software engineer at Eka Care in Bangalore, working on the main web app and the AI assistant inside it — an assistant that doesn't just chat, but acts on the user's own data.",
+        "emphasis": true
+      }
     ],
     [
-      { "text": "I'm drawn to the complex corners of a product: AI-powered features, offline-capable apps, real-time systems and SDKs. Before Eka Care, internships and side projects took me through e-commerce, social and real-time apps." }
+      {
+        "text": "I'm drawn to the complex corners of a product: AI-powered features, offline-capable apps, real-time systems and SDKs. Before Eka Care, internships and side projects took me through e-commerce, social and real-time apps."
+      }
     ],
     [
-      { "text": "What I care about most is software that feels fast, stays simple, and is easy for whoever works on it next." }
+      {
+        "text": "What I care about most is software that feels fast, stays simple, and is easy for whoever works on it next."
+      }
     ]
   ],
   "facts": [
-    { "value": "9.0", "count": 9, "decimals": 1, "unit": "/10", "label": "CGPA, B.Tech Computer Science, AKGEC (AKTU) 2025" },
-    { "value": "Top 5", "count": 5, "prefix": "Top ", "label": "PARADIGM E-Summit National Hackathon" },
-    { "value": "Finalist", "label": "RedBricks Hackathon, Ashoka University" },
-    { "value": "250+", "count": 250, "suffix": "+", "label": "Data structures and algorithms problems on LeetCode" },
-    { "value": "45", "count": 45, "label": "Members coordinated at the college software incubator" },
-    { "value": "150+", "count": 150, "suffix": "+", "label": "Students taught in a competitive-programming workshop" }
+    {
+      "value": "2",
+      "count": 2,
+      "unit": "yrs",
+      "label": "Building healthcare AI at Eka Care"
+    },
+    {
+      "value": "2",
+      "count": 2,
+      "label": "Public, open-source SDKs (Software Development Kits)"
+    },
+    {
+      "value": "~200",
+      "prefix": "~",
+      "count": 200,
+      "label": "Concurrent players on Buzzr, my real-time quiz platform"
+    },
+    {
+      "value": "Top 5",
+      "prefix": "Top ",
+      "count": 5,
+      "label": "PARADIGM E-Summit National Hackathon"
+    },
+    {
+      "value": "9.0",
+      "count": 9,
+      "decimals": 1,
+      "unit": "/10",
+      "label": "CGPA, B.Tech Computer Science, AKGEC (AKTU) 2025"
+    },
+    {
+      "value": "150+",
+      "count": 150,
+      "suffix": "+",
+      "label": "Students at my competitive-programming workshop"
+    }
   ]
 }

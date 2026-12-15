@@ -34,10 +34,10 @@ export default function Hero() {
             {profile.socials
               .filter((s) => s.inHero !== false)
               .map((s) => (
-              <a key={s.label} href={s.href} target="_blank" rel="noopener" className="lnk ul mag text-muted">
-                {s.label} ↗
-              </a>
-            ))}
+                <a key={s.label} href={s.href} target="_blank" rel="noopener" className="lnk ul mag text-muted">
+                  {s.label} ↗
+                </a>
+              ))}
             <a href={profile.resumeUrl} target="_blank" rel="noopener" className="lnk ul mag text-fg">
               Résumé ↗
             </a>

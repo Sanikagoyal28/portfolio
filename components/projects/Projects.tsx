@@ -4,6 +4,7 @@ import { useState } from "react";
 import { projects } from "@/data/content";
 import RichText from "@/components/common/RichText";
 import Section, { SectionHeading } from "@/components/layout/Section";
+import ProjectShot from "./ProjectShot";
 
 const FILTERS = ["All", "Real-time", "Full-stack", "Frontend"] as const;
 type Filter = (typeof FILTERS)[number];
@@ -48,14 +49,9 @@ export default function Projects() {
               </span>
               <h3 className="proj-name text-[clamp(40px,4.6vw,68px)] leading-none font-medium tracking-[-0.045em]">{p.name}</h3>
               <p className="text-lg text-muted">{p.tagline}</p>
-              {p.stats.length ? (
-                <div className="flex flex-wrap gap-x-8 gap-y-5 pt-3">
-                  {p.stats.map((st) => (
-                    <div key={st.label} className="flex flex-col">
-                      <span className="text-3xl leading-[1.1] font-medium tracking-[-0.03em]">{st.value}</span>
-                      <span className="font-mono text-xs text-muted">{st.label}</span>
-                    </div>
-                  ))}
+              {p.image ? (
+                <div className="pt-3">
+                  <ProjectShot image={p.image} href={p.links.live ?? p.links.source} name={p.name} />
                 </div>
               ) : null}
             </div>
@@ -69,6 +65,16 @@ export default function Projects() {
                   </li>
                 ))}
               </ul>
+              {p.stats.length ? (
+                <div className="flex flex-wrap gap-x-8 gap-y-5">
+                  {p.stats.map((st) => (
+                    <div key={st.label} className="flex flex-col">
+                      <span className="text-3xl leading-[1.1] font-medium tracking-[-0.03em]">{st.value}</span>
+                      <span className="font-mono text-xs text-muted">{st.label}</span>
+                    </div>
+                  ))}
+                </div>
+              ) : null}
               <ul aria-label="Stack" className="flex flex-wrap gap-2 font-mono text-xs">
                 {p.tags.map((tag) => (
                   <li key={tag} className="rounded-full bg-chip px-3 py-1">

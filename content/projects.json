@@ -6,32 +6,98 @@
       "tagline": "Real-time AI quiz platform",
       "description": "Host a live quiz in seconds: write the questions yourself or have AI draft them from a prompt, then play and score together in real time.",
       "highlights": [
-        [{ "text": "Live play and scoring over Socket.IO, handling around 200 players at once" }],
-        [{ "text": "Google OAuth sign-in" }],
-        [{ "text": "Postgres and Prisma backend, deployed on AWS EC2" }]
+        [
+          {
+            "text": "Live play and scoring over Socket.IO, handling around 200 players at once"
+          }
+        ],
+        [
+          {
+            "text": "Google OAuth sign-in"
+          }
+        ],
+        [
+          {
+            "text": "Postgres and Prisma backend, deployed on AWS EC2"
+          }
+        ]
       ],
-      "stats": [{ "value": "~200", "label": "concurrent players" }],
-      "tags": ["Next.js", "TypeScript", "Socket.IO", "Prisma", "PostgreSQL", "AWS EC2"],
-      "categories": ["Real-time", "Full-stack"],
+      "stats": [
+        {
+          "value": "~200",
+          "label": "concurrent players"
+        }
+      ],
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Socket.IO",
+        "Prisma",
+        "PostgreSQL",
+        "AWS EC2"
+      ],
+      "categories": [
+        "Real-time",
+        "Full-stack"
+      ],
       "links": {
         "live": "https://buzzr.silive.in/",
         "source": "https://github.com/Sanikagoyal28/buzzr"
+      },
+      "image": {
+        "src": "https://res.cloudinary.com/dclms6pnb/image/upload/v1725019305/bkny9rwaur4d149qh7i6.png",
+        "alt": "Buzzr home screen: Buzz In for a Brain Workout, with Play and Create a quiz",
+        "width": 1919,
+        "height": 886,
+        "position": "left top"
       }
     },
     {
       "name": "Tweeter",
       "kind": "Full-stack",
-      "tagline": "Full-stack social platform",
+      "tagline": "Real-time social platform",
       "description": "A social network built end to end, from the Redux front end down to the Express and MongoDB API.",
       "highlights": [
-        [{ "text": "OAuth sign-in, profiles and tweets" }],
-        [{ "text": "A following graph between users" }],
-        [{ "text": "Real-time one-to-one chat over WebSockets" }]
+        [
+          {
+            "text": "OAuth sign-in, profiles and tweets"
+          }
+        ],
+        [
+          {
+            "text": "A following graph between users"
+          }
+        ],
+        [
+          {
+            "text": "Real-time one-to-one chat over WebSockets"
+          }
+        ]
       ],
       "stats": [],
-      "tags": ["React", "Redux", "Node.js", "Express", "MongoDB", "Socket.IO"],
-      "categories": ["Real-time", "Full-stack"],
-      "links": { "source": "https://github.com/Sanikagoyal28/Tweeter" }
+      "tags": [
+        "React",
+        "Redux",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Socket.IO"
+      ],
+      "categories": [
+        "Real-time",
+        "Full-stack"
+      ],
+      "links": {
+        "source": "https://github.com/Sanikagoyal28/Tweeter"
+      },
+      "image": {
+        "src": "https://user-images.githubusercontent.com/104606182/216806589-f8b0da49-5e79-4acf-89b3-1bd48c2735d4.PNG",
+        "alt": "Tweeter sign-in screen with email, password and Continue with Google",
+        "width": 1366,
+        "height": 653,
+        "position": "left top",
+        "zoom": 1.15
+      }
     },
     {
       "name": "Scrolls",
@@ -39,17 +105,49 @@
       "tagline": "National paper-submission platform",
       "description": "The submission platform for AKGEC's national paper competition, built and launched on a 25–30 day deadline.",
       "highlights": [
-        [{ "text": "Handled registrations, teams and paper submissions for a national-level event" }],
-        [{ "text": "reCAPTCHA v3 to keep bots out" }]
+        [
+          {
+            "text": "Handled registrations, teams and paper submissions for a national-level event"
+          }
+        ],
+        [
+          {
+            "text": "reCAPTCHA v3 to keep bots out"
+          }
+        ]
       ],
       "stats": [
-        { "value": "600+", "label": "registrations" },
-        { "value": "200+", "label": "teams" },
-        { "value": "150+", "label": "papers submitted" }
+        {
+          "value": "600+",
+          "label": "registrations"
+        },
+        {
+          "value": "200+",
+          "label": "teams"
+        },
+        {
+          "value": "150+",
+          "label": "papers submitted"
+        }
       ],
-      "tags": ["React", "Redux Toolkit", "reCAPTCHA v3"],
-      "categories": ["Frontend"],
-      "links": { "source": "https://github.com/Sanikagoyal28/scrolls" }
+      "tags": [
+        "React",
+        "Redux Toolkit",
+        "reCAPTCHA v3"
+      ],
+      "categories": [
+        "Frontend"
+      ],
+      "links": {
+        "source": "https://github.com/Sanikagoyal28/scrolls"
+      },
+      "image": {
+        "src": "/assets/scrolls.png",
+        "alt": "Scrolls home page for the 2024 national technical paper presentation",
+        "width": 1920,
+        "height": 880,
+        "position": "center top"
+      }
     },
     {
       "name": "Edumate",
@@ -57,13 +155,42 @@
       "tagline": "School management ERP",
       "description": "One system for running a school, with separate panels for admins, faculty and students.",
       "highlights": [
-        [{ "text": "Attendance, events, updates and feedback" }],
-        [{ "text": "Live updates over Socket.IO" }]
+        [
+          {
+            "text": "Attendance, events, updates and feedback"
+          }
+        ],
+        [
+          {
+            "text": "Live updates over Socket.IO"
+          }
+        ]
       ],
-      "stats": [{ "value": "3", "label": "role-based panels" }],
-      "tags": ["React", "Socket.IO", "JavaScript"],
-      "categories": ["Real-time", "Frontend"],
-      "links": { "source": "https://github.com/Sanikagoyal28/Edumate" }
+      "stats": [
+        {
+          "value": "3",
+          "label": "role-based panels"
+        }
+      ],
+      "tags": [
+        "React",
+        "Socket.IO",
+        "JavaScript"
+      ],
+      "categories": [
+        "Real-time",
+        "Frontend"
+      ],
+      "links": {
+        "source": "https://github.com/Sanikagoyal28/Edumate"
+      },
+      "image": {
+        "src": "/assets/edumate.png",
+        "alt": "Edumate sign-in screen",
+        "width": 1918,
+        "height": 880,
+        "position": "center top"
+      }
     }
   ]
 }
