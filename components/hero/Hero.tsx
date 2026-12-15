@@ -31,7 +31,9 @@ export default function Hero() {
         </p>
         <div className="flex flex-col items-start gap-3.5 font-mono text-[13px]">
           <div className="flex flex-wrap gap-x-5 gap-y-1">
-            {profile.socials.map((s) => (
+            {profile.socials
+              .filter((s) => s.inHero !== false)
+              .map((s) => (
               <a key={s.label} href={s.href} target="_blank" rel="noopener" className="lnk ul mag text-muted">
                 {s.label} ↗
               </a>
